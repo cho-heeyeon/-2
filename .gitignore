@@ -1,0 +1,7 @@
+# Logs
+firebase-debug.log
+*.log
+
+# IDE and other files
+.idx/
+.vscode/
